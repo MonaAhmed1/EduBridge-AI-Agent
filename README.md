@@ -112,6 +112,4 @@ workflows.
 - [Architecture diagrams](docs/architecture.md)
 - [Testing report](docs/testing_report.md)
 - [Bridge checklist](docs/bridge_checklist.md)
-=======
-# EduBridge-AI-Agent
->>>>>>> ae1679929090e422adb6e6df9599c318899f8adb
+  
